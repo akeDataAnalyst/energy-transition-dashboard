@@ -84,5 +84,8 @@ african-energy-transition-dashboard/
 │       ├── 3_Regional_Comparison.py
 │       └── 4_Data_Notes.py
 │
-├── requirements.txt         
+├── requirements.txt
 └── README.md
+
+```
+## **Developed by Aklilu Abera | Data Analyst**   
