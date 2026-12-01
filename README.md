@@ -1,4 +1,4 @@
-# African Electricity Transition Intelligence Dashboard
+# Electricity Transition Intelligence Dashboard
 
 [![Live Demo](https://img.shields.io/badge/Streamlit-Live%20Demo-brightgreen)](https://african-energy-transition-dashboard-mwxincbpd7fdbi4dwkvahm.streamlit.app/)
 
